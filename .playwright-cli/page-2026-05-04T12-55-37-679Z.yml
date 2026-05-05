@@ -1,0 +1,141 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link "Bags Creator Copilot" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e5]:
+        - link "Create" [ref=e6] [cursor=pointer]:
+          - /url: /create
+        - link "Fit Check" [ref=e7] [cursor=pointer]:
+          - /url: /fit-check
+        - link "Launch Kit" [ref=e8] [cursor=pointer]:
+          - /url: /launch-kit
+        - link "Fee Planner" [ref=e9] [cursor=pointer]:
+          - /url: /fee-planner
+        - link "Learn" [ref=e10] [cursor=pointer]:
+          - /url: /learn
+        - link "Export" [ref=e11] [cursor=pointer]:
+          - /url: /export
+      - link "Start" [ref=e12] [cursor=pointer]:
+        - /url: /create
+  - main [ref=e13]:
+    - generic [ref=e419]:
+      - generic [ref=e420]:
+        - link "1. Input" [ref=e421] [cursor=pointer]:
+          - /url: /create
+        - link "2. Fit" [ref=e422] [cursor=pointer]:
+          - /url: /fit-check
+        - link "3. Kit" [ref=e423] [cursor=pointer]:
+          - /url: /launch-kit
+        - link "4. Fees" [ref=e424] [cursor=pointer]:
+          - /url: /fee-planner
+        - link "5. Export" [ref=e425] [cursor=pointer]:
+          - /url: /export
+      - generic [ref=e426]:
+        - paragraph [ref=e427]: Step 5
+        - heading "Export launch preparation" [level=1] [ref=e428]
+        - paragraph [ref=e429]: Review everything saved in localStorage, copy the full package, export Markdown, and check launch readiness.
+      - generic [ref=e430]:
+        - button "Copy all" [ref=e431] [cursor=pointer]
+        - button "Export Markdown" [active] [ref=e432] [cursor=pointer]
+      - generic [ref=e433]:
+        - generic [ref=e434]:
+          - heading "Project input" [level=2] [ref=e436]
+          - generic [ref=e438]:
+            - generic [ref=e439]:
+              - term [ref=e440]: projectName
+              - definition [ref=e441]: Moon Rabbit Studio
+            - generic [ref=e442]:
+              - term [ref=e443]: creatorName
+              - definition [ref=e444]: Lina Chen
+            - generic [ref=e445]:
+              - term [ref=e446]: creatorType
+              - definition [ref=e447]: Independent animation creator
+            - generic [ref=e448]:
+              - term [ref=e449]: projectCategory
+              - definition [ref=e450]: Animated short series
+            - generic [ref=e451]:
+              - term [ref=e452]: projectStage
+              - definition [ref=e453]: Prototype and early community
+            - generic [ref=e454]:
+              - term [ref=e455]: shortDescription
+              - definition [ref=e456]: A cozy sci-fi animated short series about a rabbit mechanic repairing memories on abandoned moons.
+            - generic [ref=e457]:
+              - term [ref=e458]: targetAudience
+              - definition [ref=e459]: Animation fans, cozy sci-fi communities, indie creator supporters
+            - generic [ref=e460]:
+              - term [ref=e461]: currentAssets
+              - definition [ref=e462]: Character sketches, one teaser animatic, soundtrack drafts, lore notes
+            - generic [ref=e463]:
+              - term [ref=e464]: communityStatus
+              - definition [ref=e465]: Small Discord with 180 members and weekly art updates on X
+            - generic [ref=e466]:
+              - term [ref=e467]: supportGoal
+              - definition [ref=e468]: Fund a polished pilot episode and reward early community contributors
+            - generic [ref=e469]:
+              - term [ref=e470]: contributorRoles
+              - definition [ref=e471]: Animator, background artist, composer, community lead, lore editor
+            - generic [ref=e472]:
+              - term [ref=e473]: longTermVision
+              - definition [ref=e474]: Build a community-backed animation universe with shorts, music drops, art books, and open collaboration prompts.
+        - generic [ref=e475]:
+          - heading "Fit check result" [level=2] [ref=e477]
+          - generic [ref=e479]:
+            - paragraph [ref=e480]: 91 - Strong Bags fit
+            - paragraph [ref=e481]: Moon Rabbit Studio should be positioned as a creator-led Animated short series launch where supporters help turn an existing creative direction into a public release.
+        - generic [ref=e482]:
+          - heading "Launch kit result" [level=2] [ref=e484]
+          - generic [ref=e486]:
+            - paragraph [ref=e487]: Moon Rabbit Studio is a creator-led Animated short series inviting early supporters to help bring the next chapter to life.
+            - paragraph [ref=e488]: A cozy sci-fi animated short series about a rabbit mechanic repairing memories on abandoned moons.
+        - generic [ref=e489]:
+          - heading "Fee sharing result" [level=2] [ref=e491]
+          - list [ref=e493]:
+            - listitem [ref=e494]: "Creator lead (TBD): 33%"
+            - listitem [ref=e495]: "Community lead (TBD): 33%"
+            - listitem [ref=e496]: "Technical support (TBD): 34%"
+        - generic [ref=e497]:
+          - heading "Launch Checklist" [level=2] [ref=e499]
+          - generic [ref=e501]:
+            - generic [ref=e502]:
+              - checkbox "Project name" [ref=e503]
+              - text: Project name
+            - generic [ref=e504]:
+              - checkbox "Project description" [ref=e505]
+              - text: Project description
+            - generic [ref=e506]:
+              - checkbox "Logo" [ref=e507]
+              - text: Logo
+            - generic [ref=e508]:
+              - checkbox "Demo video" [ref=e509]
+              - text: Demo video
+            - generic [ref=e510]:
+              - checkbox "Roadmap" [ref=e511]
+              - text: Roadmap
+            - generic [ref=e512]:
+              - checkbox "Community plan" [ref=e513]
+              - text: Community plan
+            - generic [ref=e514]:
+              - checkbox "Social posts" [ref=e515]
+              - text: Social posts
+            - generic [ref=e516]:
+              - checkbox "Contributor roles" [ref=e517]
+              - text: Contributor roles
+            - generic [ref=e518]:
+              - checkbox "Transparency statement" [ref=e519]
+              - text: Transparency statement
+            - generic [ref=e520]:
+              - checkbox "GitHub link" [ref=e521]
+              - text: GitHub link
+            - generic [ref=e522]:
+              - checkbox "Website link" [ref=e523]
+              - text: Website link
+            - generic [ref=e524]:
+              - checkbox "Bags launch preparation" [ref=e525]
+              - text: Bags launch preparation
+        - generic [ref=e526]:
+          - heading "Markdown preview" [level=2] [ref=e528]
+          - generic [ref=e530]: "# Bags Creator Copilot Export ## Project Input - Project Name: Moon Rabbit Studio - Creator Name: Lina Chen - Creator Type: Independent animation creator - Project Category: Animated short series - Project Stage: Prototype and early community - Short Description: A cozy sci-fi animated short series about a rabbit mechanic repairing memories on abandoned moons. - Target Audience: Animation fans, cozy sci-fi communities, indie creator supporters - Current Assets: Character sketches, one teaser animatic, soundtrack drafts, lore notes - Community Status: Small Discord with 180 members and weekly art updates on X - Support Goal: Fund a polished pilot episode and reward early community contributors - Contributor Roles: Animator, background artist, composer, community lead, lore editor - Long-term Vision: Build a community-backed animation universe with shorts, music drops, art books, and open collaboration prompts. ## Fit Check - Score: 91 - Fit Level: Strong Bags fit ### Why This Fits - Moon Rabbit Studio has a clear creative identity that can be explained without Web3 jargon. - The project category, Animated short series, works well for community-backed launch storytelling. - Existing assets give supporters something concrete to evaluate before launch. - There is already early community context, which helps make a launch feel participatory. ### Improvements - Prepare a concise launch page with the project promise, current progress, and creator background. - Collect proof-of-work materials such as sketches, demos, short clips, screenshots, or behind-the-scenes notes. - Define contributor roles before launch so fee sharing conversations stay transparent. - Write a public roadmap with near-term deliverables and realistic update cadence. ### Suggested Positioning Moon Rabbit Studio should be positioned as a creator-led Animated short series launch where supporters help turn an existing creative direction into a public release. ### Risks and Missing Materials - Supporters may not understand what is ready now versus what is still experimental. - Fee sharing expectations can become unclear if roles and contribution windows are not documented. - The launch should avoid language that implies investment returns or financial promises. - Missing visual assets, timeline details, or community rules may weaken launch confidence. ## Launch Kit ### One-line Pitch Moon Rabbit Studio is a creator-led Animated short series inviting early supporters to help bring the next chapter to life. ### Short Description A cozy sci-fi animated short series about a rabbit mechanic repairing memories on abandoned moons. ### Long Description Moon Rabbit Studio is led by Lina Chen, a Independent animation creator developing Animated short series. The project is currently at the Prototype and early community stage. The launch goal is to turn existing materials into a clearer public roadmap, invite aligned contributors, and help supporters understand what will be built next without requiring Web3 knowledge. ### Creator Story Lina Chen is building from a simple belief: creative projects become stronger when early supporters can see the process, understand the tradeoffs, and contribute in practical ways. Moon Rabbit Studio is designed to make that relationship more transparent from the beginning. ### 30-day Roadmap - Publish the launch page, project description, and current asset preview. - Share weekly creator updates with progress notes and open questions. - Confirm contributor roles, responsibilities, and communication rhythm. ### 90-day Roadmap - Release the first polished milestone based on the support goal. - Host community feedback sessions and document requested improvements. - Publish a transparent budget and production progress recap. ### 180-day Roadmap - Deliver a larger public release or showcase package. - Expand the contributor system for recurring creative support. - Prepare the next launch cycle with lessons from the first community-backed phase. ### Community Plan - Use one primary community channel for updates and questions. - Post weekly proof-of-work updates with images, clips, builds, drafts, or changelogs. - Create contributor guidelines so people know how to help without confusion. - Keep launch language focused on participation, access, transparency, and creative progress. ### Supporter FAQ - Q: Do I need to understand Web3 to support this project? A: No. The launch materials should explain the project in simple creative terms first. - Q: What will supporters see after launch? A: Supporters should receive regular progress updates, milestone previews, and clear notes about what changed. - Q: Is this an investment? A: No. This launch draft does not promise financial returns or investment outcomes. ### Transparency Statement This project will share progress, known risks, contributor roles, and roadmap changes openly. Timelines may change as production needs become clearer, and any major scope changes will be communicated to the community. ### Demo Video Script Opening: Meet Moon Rabbit Studio, a Animated short series by Lina Chen. Problem: Independent creators often have strong ideas but weak launch materials. Solution: This launch turns the idea, assets, roadmap, and contributor roles into a clear community-backed plan. Call to action: Follow the project, review the roadmap, and join the community if you want to support the next milestone. ## Fee Sharing Plan - Creator lead (TBD): 33% - Allocation should reflect documented contribution and ongoing responsibility. - Community lead (TBD): 33% - Allocation should reflect documented contribution and ongoing responsibility. - Technical support (TBD): 34% - Allocation should reflect documented contribution and ongoing responsibility. ### Fee Sharing Risks - The team may overestimate future contributions before work is delivered. - Roles can change after launch, so the plan needs a review process. - Public messaging should avoid implying financial returns. - Legal, tax, and platform-specific requirements are not covered by this mock planner. ### Disclaimer This is not financial advice. This is a planning draft for creator launch preparation. ## Launch Checklist - [ ] Project name - [ ] Project description - [ ] Logo - [ ] Demo video - [ ] Roadmap - [ ] Community plan - [ ] Social posts - [ ] Contributor roles - [ ] Transparency statement - [ ] GitHub link - [ ] Website link - [ ] Bags launch preparation"
+  - button "Open Next.js Dev Tools" [ref=e84] [cursor=pointer]:
+    - img [ref=e85]
+  - alert [ref=e90]

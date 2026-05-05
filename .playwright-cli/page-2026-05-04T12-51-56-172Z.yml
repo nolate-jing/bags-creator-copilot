@@ -1,0 +1,108 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link "Bags Creator Copilot" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e5]:
+        - link "Create" [ref=e6] [cursor=pointer]:
+          - /url: /create
+        - link "Fit Check" [ref=e7] [cursor=pointer]:
+          - /url: /fit-check
+        - link "Launch Kit" [ref=e8] [cursor=pointer]:
+          - /url: /launch-kit
+        - link "Fee Planner" [ref=e9] [cursor=pointer]:
+          - /url: /fee-planner
+        - link "Learn" [ref=e10] [cursor=pointer]:
+          - /url: /learn
+        - link "Export" [ref=e11] [cursor=pointer]:
+          - /url: /export
+      - link "Start" [ref=e12] [cursor=pointer]:
+        - /url: /create
+  - main [ref=e13]:
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - link "1. Input" [ref=e93] [cursor=pointer]:
+          - /url: /create
+        - link "2. Fit" [ref=e94] [cursor=pointer]:
+          - /url: /fit-check
+        - link "3. Kit" [ref=e95] [cursor=pointer]:
+          - /url: /launch-kit
+        - link "4. Fees" [ref=e96] [cursor=pointer]:
+          - /url: /fee-planner
+        - link "5. Export" [ref=e97] [cursor=pointer]:
+          - /url: /export
+      - generic [ref=e98]:
+        - paragraph [ref=e99]: Step 1
+        - heading "Describe the creator project" [level=1] [ref=e100]
+        - paragraph [ref=e101]: Capture the project idea, assets, audience, goals, and contributor context. This is saved locally in your browser.
+      - generic [ref=e102]:
+        - generic [ref=e103]:
+          - generic [ref=e104]:
+            - heading "Project input" [level=2] [ref=e105]
+            - paragraph [ref=e106]: Save the raw creator context before generating launch materials.
+          - button "Use Demo Animation Project" [active] [ref=e107] [cursor=pointer]
+        - generic [ref=e108]:
+          - generic [ref=e109]:
+            - text: Project Name
+            - textbox "Project Name" [ref=e110]:
+              - /placeholder: Moon Rabbit Studio
+              - text: Moon Rabbit Studio
+          - generic [ref=e111]:
+            - text: Creator Name
+            - textbox "Creator Name" [ref=e112]:
+              - /placeholder: Lina Chen
+              - text: Lina Chen
+          - generic [ref=e113]:
+            - text: Creator Type
+            - textbox "Creator Type" [ref=e114]:
+              - /placeholder: Independent animation creator
+              - text: Independent animation creator
+          - generic [ref=e115]:
+            - text: Project Category
+            - textbox "Project Category" [ref=e116]:
+              - /placeholder: Animation, music, game, comic, AI content
+              - text: Animated short series
+          - generic [ref=e117]:
+            - text: Project Stage
+            - textbox "Project Stage" [ref=e118]:
+              - /placeholder: Idea, prototype, early community, ready to launch
+              - text: Prototype and early community
+          - generic [ref=e119]:
+            - text: Short Description
+            - textbox "Short Description" [ref=e120]:
+              - /placeholder: Describe the project in 2-3 sentences
+              - text: A cozy sci-fi animated short series about a rabbit mechanic repairing memories on abandoned moons.
+          - generic [ref=e121]:
+            - text: Target Audience
+            - textbox "Target Audience" [ref=e122]:
+              - /placeholder: Who should care about this project?
+              - text: Animation fans, cozy sci-fi communities, indie creator supporters
+          - generic [ref=e123]:
+            - text: Current Assets
+            - textbox "Current Assets" [ref=e124]:
+              - /placeholder: Sketches, demos, clips, GitHub, songs, community posts
+              - text: Character sketches, one teaser animatic, soundtrack drafts, lore notes
+          - generic [ref=e125]:
+            - text: Community Status
+            - textbox "Community Status" [ref=e126]:
+              - /placeholder: Discord, X, YouTube, newsletter, current supporters
+              - text: Small Discord with 180 members and weekly art updates on X
+          - generic [ref=e127]:
+            - text: Support Goal
+            - textbox "Support Goal" [ref=e128]:
+              - /placeholder: What should community support help unlock?
+              - text: Fund a polished pilot episode and reward early community contributors
+          - generic [ref=e129]:
+            - text: Contributor Roles
+            - textbox "Contributor Roles" [ref=e130]:
+              - /placeholder: Artist, developer, composer, community lead...
+              - text: Animator, background artist, composer, community lead, lore editor
+          - generic [ref=e131]:
+            - text: Long-term Vision
+            - textbox "Long-term Vision" [ref=e132]:
+              - /placeholder: What could this become in 6-18 months?
+              - text: Build a community-backed animation universe with shorts, music drops, art books, and open collaboration prompts.
+        - button "Continue" [ref=e134] [cursor=pointer]
+  - button "Open Next.js Dev Tools" [ref=e84] [cursor=pointer]:
+    - img [ref=e85]
+  - alert [ref=e90]

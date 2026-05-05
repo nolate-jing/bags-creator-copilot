@@ -1,0 +1,77 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link "Bags Creator Copilot" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e5]:
+        - link "Create" [ref=e6] [cursor=pointer]:
+          - /url: /create
+        - link "Fit Check" [ref=e7] [cursor=pointer]:
+          - /url: /fit-check
+        - link "Launch Kit" [ref=e8] [cursor=pointer]:
+          - /url: /launch-kit
+        - link "Fee Planner" [ref=e9] [cursor=pointer]:
+          - /url: /fee-planner
+        - link "Learn" [ref=e10] [cursor=pointer]:
+          - /url: /learn
+        - link "Export" [ref=e11] [cursor=pointer]:
+          - /url: /export
+      - link "Start" [ref=e12] [cursor=pointer]:
+        - /url: /create
+  - main [ref=e13]:
+    - generic [ref=e135]:
+      - generic [ref=e136]:
+        - link "1. Input" [ref=e137] [cursor=pointer]:
+          - /url: /create
+        - link "2. Fit" [ref=e138] [cursor=pointer]:
+          - /url: /fit-check
+        - link "3. Kit" [ref=e139] [cursor=pointer]:
+          - /url: /launch-kit
+        - link "4. Fees" [ref=e140] [cursor=pointer]:
+          - /url: /fee-planner
+        - link "5. Export" [ref=e141] [cursor=pointer]:
+          - /url: /export
+      - generic [ref=e142]:
+        - paragraph [ref=e143]: Step 2
+        - heading "Bags project fit check" [level=1] [ref=e144]
+        - paragraph [ref=e145]: Generate a mock readiness analysis for the creator project. This is a product demo draft, not platform approval.
+      - generic [ref=e146]:
+        - button "Regenerate" [active] [ref=e151] [cursor=pointer]
+        - button "Copy result" [ref=e152] [cursor=pointer]
+      - generic [ref=e153]:
+        - generic [ref=e154]:
+          - generic [ref=e155]:
+            - paragraph [ref=e156]: Bags Fit Score
+            - paragraph [ref=e157]: "91"
+          - generic [ref=e158]:
+            - paragraph [ref=e159]: Fit Level
+            - paragraph [ref=e160]: Strong Bags fit
+        - generic [ref=e161]:
+          - heading "Why this project fits Bags" [level=2] [ref=e163]
+          - list [ref=e165]:
+            - listitem [ref=e166]: Moon Rabbit Studio has a clear creative identity that can be explained without Web3 jargon.
+            - listitem [ref=e167]: The project category, Animated short series, works well for community-backed launch storytelling.
+            - listitem [ref=e168]: Existing assets give supporters something concrete to evaluate before launch.
+            - listitem [ref=e169]: There is already early community context, which helps make a launch feel participatory.
+        - generic [ref=e170]:
+          - heading "What to improve before launch" [level=2] [ref=e172]
+          - list [ref=e174]:
+            - listitem [ref=e175]: Prepare a concise launch page with the project promise, current progress, and creator background.
+            - listitem [ref=e176]: Collect proof-of-work materials such as sketches, demos, short clips, screenshots, or behind-the-scenes notes.
+            - listitem [ref=e177]: Define contributor roles before launch so fee sharing conversations stay transparent.
+            - listitem [ref=e178]: Write a public roadmap with near-term deliverables and realistic update cadence.
+        - generic [ref=e179]:
+          - heading "Suggested Bags positioning" [level=2] [ref=e181]
+          - paragraph [ref=e183]: Moon Rabbit Studio should be positioned as a creator-led Animated short series launch where supporters help turn an existing creative direction into a public release.
+        - generic [ref=e184]:
+          - heading "Risks and missing materials" [level=2] [ref=e186]
+          - list [ref=e188]:
+            - listitem [ref=e189]: Supporters may not understand what is ready now versus what is still experimental.
+            - listitem [ref=e190]: Fee sharing expectations can become unclear if roles and contribution windows are not documented.
+            - listitem [ref=e191]: The launch should avoid language that implies investment returns or financial promises.
+            - listitem [ref=e192]: Missing visual assets, timeline details, or community rules may weaken launch confidence.
+        - link "Continue to Launch Kit" [ref=e194] [cursor=pointer]:
+          - /url: /launch-kit
+  - button "Open Next.js Dev Tools" [ref=e84] [cursor=pointer]:
+    - img [ref=e85]
+  - alert [ref=e90]

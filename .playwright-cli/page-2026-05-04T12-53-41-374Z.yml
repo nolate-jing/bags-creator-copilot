@@ -1,0 +1,44 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link "Bags Creator Copilot" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e5]:
+        - link "Create" [ref=e6] [cursor=pointer]:
+          - /url: /create
+        - link "Fit Check" [ref=e7] [cursor=pointer]:
+          - /url: /fit-check
+        - link "Launch Kit" [ref=e8] [cursor=pointer]:
+          - /url: /launch-kit
+        - link "Fee Planner" [ref=e9] [cursor=pointer]:
+          - /url: /fee-planner
+        - link "Learn" [ref=e10] [cursor=pointer]:
+          - /url: /learn
+        - link "Export" [ref=e11] [cursor=pointer]:
+          - /url: /export
+      - link "Start" [ref=e12] [cursor=pointer]:
+        - /url: /create
+  - main [ref=e13]:
+    - generic [ref=e195]:
+      - generic [ref=e196]:
+        - link "1. Input" [ref=e197] [cursor=pointer]:
+          - /url: /create
+        - link "2. Fit" [ref=e198] [cursor=pointer]:
+          - /url: /fit-check
+        - link "3. Kit" [ref=e199] [cursor=pointer]:
+          - /url: /launch-kit
+        - link "4. Fees" [ref=e200] [cursor=pointer]:
+          - /url: /fee-planner
+        - link "5. Export" [ref=e201] [cursor=pointer]:
+          - /url: /export
+      - generic [ref=e202]:
+        - paragraph [ref=e203]: Step 3
+        - heading "Bags launch kit" [level=1] [ref=e204]
+        - paragraph [ref=e205]: Generate mock launch copy, roadmap, community plan, FAQ, transparency statement, and demo video script.
+      - button "Generate launch kit" [ref=e207] [cursor=pointer]
+      - generic [ref=e208]:
+        - heading "Ready to generate" [level=2] [ref=e209]
+        - paragraph [ref=e210]: Click Generate launch kit to create copy and planning material from your project input.
+  - button "Open Next.js Dev Tools" [ref=e84] [cursor=pointer]:
+    - img [ref=e85]
+  - alert [ref=e90]

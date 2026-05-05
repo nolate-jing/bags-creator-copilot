@@ -1,0 +1,80 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link "Bags Creator Copilot" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e5]:
+        - link "Create" [ref=e6] [cursor=pointer]:
+          - /url: /create
+        - link "Fit Check" [ref=e7] [cursor=pointer]:
+          - /url: /fit-check
+        - link "Launch Kit" [ref=e8] [cursor=pointer]:
+          - /url: /launch-kit
+        - link "Fee Planner" [ref=e9] [cursor=pointer]:
+          - /url: /fee-planner
+        - link "Learn" [ref=e10] [cursor=pointer]:
+          - /url: /learn
+        - link "Export" [ref=e11] [cursor=pointer]:
+          - /url: /export
+      - link "Start" [ref=e12] [cursor=pointer]:
+        - /url: /create
+  - main [ref=e13]:
+    - generic [ref=e14]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - paragraph [ref=e18]: Bags Creator Copilot
+          - heading "Turn creative ideas into Bags-ready launch materials." [level=1] [ref=e19]
+          - paragraph [ref=e20]: AI launch assistant for non-Web3 creators building Bags-ready tokenized projects.
+          - generic [ref=e21]:
+            - link "Start" [ref=e22] [cursor=pointer]:
+              - /url: /create
+            - link "Learn Bags basics" [ref=e23] [cursor=pointer]:
+              - /url: /learn
+        - generic [ref=e25]:
+          - paragraph [ref=e26]: Launch workspace
+          - generic [ref=e27]:
+            - generic [ref=e28]:
+              - generic [ref=e29]: "1"
+              - generic [ref=e30]: Project context
+            - generic [ref=e31]:
+              - generic [ref=e32]: "2"
+              - generic [ref=e33]: Fit check
+            - generic [ref=e34]:
+              - generic [ref=e35]: "3"
+              - generic [ref=e36]: Launch kit
+            - generic [ref=e37]:
+              - generic [ref=e38]: "4"
+              - generic [ref=e39]: Fee plan
+            - generic [ref=e40]:
+              - generic [ref=e41]: "5"
+              - generic [ref=e42]: Export
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - heading "Problem" [level=2] [ref=e45]
+          - paragraph [ref=e46]: Many creators have strong projects, audiences, and assets, but the Web3 launch process feels unfamiliar. They need positioning, roadmap clarity, contributor roles, and simple explanations before they can launch well.
+        - generic [ref=e47]:
+          - heading "Solution" [level=2] [ref=e48]
+          - paragraph [ref=e49]: "Bags Creator Copilot turns raw creator context into structured launch materials: fit analysis, pitch copy, community plans, fee sharing drafts, and an exportable launch checklist."
+      - generic [ref=e51]:
+        - heading "Features" [level=2] [ref=e52]
+        - generic [ref=e53]:
+          - paragraph [ref=e55]: Creator-friendly project intake
+          - paragraph [ref=e57]: Mock Bags fit analysis
+          - paragraph [ref=e59]: Launch kit generation
+          - paragraph [ref=e61]: Fee sharing planning draft
+          - paragraph [ref=e63]: Markdown export and checklist
+      - generic [ref=e64]:
+        - heading "How it works" [level=2] [ref=e65]
+        - generic [ref=e66]:
+          - generic [ref=e67]:
+            - paragraph [ref=e68]: Step 1
+            - paragraph [ref=e69]: Describe the creator project
+          - generic [ref=e70]:
+            - paragraph [ref=e71]: Step 2
+            - paragraph [ref=e72]: Generate Bags fit analysis
+          - generic [ref=e73]:
+            - paragraph [ref=e74]: Step 3
+            - paragraph [ref=e75]: Create launch materials
+          - generic [ref=e76]:
+            - paragraph [ref=e77]: Step 4
+            - paragraph [ref=e78]: Export a launch prep package

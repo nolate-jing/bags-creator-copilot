@@ -1,0 +1,128 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link "Bags Creator Copilot" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e5]:
+        - link "Create" [ref=e6] [cursor=pointer]:
+          - /url: /create
+        - link "Fit Check" [ref=e7] [cursor=pointer]:
+          - /url: /fit-check
+        - link "Launch Kit" [ref=e8] [cursor=pointer]:
+          - /url: /launch-kit
+        - link "Fee Planner" [ref=e9] [cursor=pointer]:
+          - /url: /fee-planner
+        - link "Learn" [ref=e10] [cursor=pointer]:
+          - /url: /learn
+        - link "Export" [ref=e11] [cursor=pointer]:
+          - /url: /export
+      - link "Start" [ref=e12] [cursor=pointer]:
+        - /url: /create
+  - main [ref=e13]:
+    - generic [ref=e303]:
+      - generic [ref=e304]:
+        - link "1. Input" [ref=e305] [cursor=pointer]:
+          - /url: /create
+        - link "2. Fit" [ref=e306] [cursor=pointer]:
+          - /url: /fit-check
+        - link "3. Kit" [ref=e307] [cursor=pointer]:
+          - /url: /launch-kit
+        - link "4. Fees" [ref=e308] [cursor=pointer]:
+          - /url: /fee-planner
+        - link "5. Export" [ref=e309] [cursor=pointer]:
+          - /url: /export
+      - generic [ref=e310]:
+        - paragraph [ref=e311]: Step 4
+        - heading "Fee sharing planner" [level=1] [ref=e312]
+        - paragraph [ref=e313]: Draft a simple contributor allocation plan for launch preparation. Keep it transparent, conservative, and easy to review.
+      - generic [ref=e314]: This is not financial advice. This is a planning draft for creator launch preparation.
+      - generic [ref=e315]:
+        - generic [ref=e316]:
+          - heading "Team roles" [level=2] [ref=e317]
+          - button "Add role" [ref=e318] [cursor=pointer]
+        - generic [ref=e319]:
+          - generic [ref=e320]:
+            - textbox "Role" [ref=e321]: Creator lead
+            - textbox "Person or TBD" [ref=e322]
+            - textbox "Contribution" [ref=e323]
+          - generic [ref=e324]:
+            - textbox "Role" [ref=e325]: Community lead
+            - textbox "Person or TBD" [ref=e326]
+            - textbox "Contribution" [ref=e327]
+          - generic [ref=e328]:
+            - textbox "Role" [ref=e329]: Technical support
+            - textbox "Person or TBD" [ref=e330]
+            - textbox "Contribution" [ref=e331]
+        - button "Regenerate fee plan" [active] [ref=e337] [cursor=pointer]
+      - generic [ref=e338]:
+        - generic [ref=e339]:
+          - heading "Suggested allocation table" [level=2] [ref=e341]
+          - table [ref=e344]:
+            - rowgroup [ref=e345]:
+              - row "Role Person Allocation Rationale" [ref=e346]:
+                - columnheader "Role" [ref=e347]
+                - columnheader "Person" [ref=e348]
+                - columnheader "Allocation" [ref=e349]
+                - columnheader "Rationale" [ref=e350]
+            - rowgroup [ref=e351]:
+              - row "Creator lead TBD 33% Allocation should reflect documented contribution and ongoing responsibility." [ref=e352]:
+                - cell "Creator lead" [ref=e353]
+                - cell "TBD" [ref=e354]
+                - cell "33%" [ref=e355]
+                - cell "Allocation should reflect documented contribution and ongoing responsibility." [ref=e356]
+              - row "Community lead TBD 33% Allocation should reflect documented contribution and ongoing responsibility." [ref=e357]:
+                - cell "Community lead" [ref=e358]
+                - cell "TBD" [ref=e359]
+                - cell "33%" [ref=e360]
+                - cell "Allocation should reflect documented contribution and ongoing responsibility." [ref=e361]
+              - row "Technical support TBD 34% Allocation should reflect documented contribution and ongoing responsibility." [ref=e362]:
+                - cell "Technical support" [ref=e363]
+                - cell "TBD" [ref=e364]
+                - cell "34%" [ref=e365]
+                - cell "Allocation should reflect documented contribution and ongoing responsibility." [ref=e366]
+        - generic [ref=e367]:
+          - heading "Explanation by role" [level=2] [ref=e369]
+          - list [ref=e371]:
+            - listitem [ref=e372]: Creator lead (TBD) receives 33% in this draft because their contribution should be visible before launch and reviewed as responsibilities change.
+            - listitem [ref=e373]: Community lead (TBD) receives 33% in this draft because their contribution should be visible before launch and reviewed as responsibilities change.
+            - listitem [ref=e374]: Technical support (TBD) receives 34% in this draft because their contribution should be visible before launch and reviewed as responsibilities change.
+        - generic [ref=e375]:
+          - heading "Alternative conservative plan" [level=2] [ref=e377]
+          - table [ref=e380]:
+            - rowgroup [ref=e381]:
+              - row "Role Person Allocation Rationale" [ref=e382]:
+                - columnheader "Role" [ref=e383]
+                - columnheader "Person" [ref=e384]
+                - columnheader "Allocation" [ref=e385]
+                - columnheader "Rationale" [ref=e386]
+            - rowgroup [ref=e387]:
+              - row "Creator lead TBD 25% Allocation should reflect documented contribution and ongoing responsibility." [ref=e388]:
+                - cell "Creator lead" [ref=e389]
+                - cell "TBD" [ref=e390]
+                - cell "25%" [ref=e391]
+                - cell "Allocation should reflect documented contribution and ongoing responsibility." [ref=e392]
+              - row "Community lead TBD 25% Allocation should reflect documented contribution and ongoing responsibility." [ref=e393]:
+                - cell "Community lead" [ref=e394]
+                - cell "TBD" [ref=e395]
+                - cell "25%" [ref=e396]
+                - cell "Allocation should reflect documented contribution and ongoing responsibility." [ref=e397]
+              - row "Technical support TBD 26% Allocation should reflect documented contribution and ongoing responsibility." [ref=e398]:
+                - cell "Technical support" [ref=e399]
+                - cell "TBD" [ref=e400]
+                - cell "26%" [ref=e401]
+                - cell "Allocation should reflect documented contribution and ongoing responsibility." [ref=e402]
+        - generic [ref=e403]:
+          - heading "Risks" [level=2] [ref=e405]
+          - list [ref=e407]:
+            - listitem [ref=e408]: The team may overestimate future contributions before work is delivered.
+            - listitem [ref=e409]: Roles can change after launch, so the plan needs a review process.
+            - listitem [ref=e410]: Public messaging should avoid implying financial returns.
+            - listitem [ref=e411]: Legal, tax, and platform-specific requirements are not covered by this mock planner.
+        - generic [ref=e412]:
+          - heading "Disclaimer" [level=2] [ref=e414]
+          - paragraph [ref=e416]: This is not financial advice. This is a planning draft for creator launch preparation.
+        - link "Continue to Export" [ref=e418] [cursor=pointer]:
+          - /url: /export
+  - button "Open Next.js Dev Tools" [ref=e84] [cursor=pointer]:
+    - img [ref=e85]
+  - alert [ref=e90]

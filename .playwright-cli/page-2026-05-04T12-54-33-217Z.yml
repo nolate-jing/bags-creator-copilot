@@ -1,0 +1,62 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link "Bags Creator Copilot" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e5]:
+        - link "Create" [ref=e6] [cursor=pointer]:
+          - /url: /create
+        - link "Fit Check" [ref=e7] [cursor=pointer]:
+          - /url: /fit-check
+        - link "Launch Kit" [ref=e8] [cursor=pointer]:
+          - /url: /launch-kit
+        - link "Fee Planner" [ref=e9] [cursor=pointer]:
+          - /url: /fee-planner
+        - link "Learn" [ref=e10] [cursor=pointer]:
+          - /url: /learn
+        - link "Export" [ref=e11] [cursor=pointer]:
+          - /url: /export
+      - link "Start" [ref=e12] [cursor=pointer]:
+        - /url: /create
+  - main [ref=e13]:
+    - generic [ref=e303]:
+      - generic [ref=e304]:
+        - link "1. Input" [ref=e305] [cursor=pointer]:
+          - /url: /create
+        - link "2. Fit" [ref=e306] [cursor=pointer]:
+          - /url: /fit-check
+        - link "3. Kit" [ref=e307] [cursor=pointer]:
+          - /url: /launch-kit
+        - link "4. Fees" [ref=e308] [cursor=pointer]:
+          - /url: /fee-planner
+        - link "5. Export" [ref=e309] [cursor=pointer]:
+          - /url: /export
+      - generic [ref=e310]:
+        - paragraph [ref=e311]: Step 4
+        - heading "Fee sharing planner" [level=1] [ref=e312]
+        - paragraph [ref=e313]: Draft a simple contributor allocation plan for launch preparation. Keep it transparent, conservative, and easy to review.
+      - generic [ref=e314]: This is not financial advice. This is a planning draft for creator launch preparation.
+      - generic [ref=e315]:
+        - generic [ref=e316]:
+          - heading "Team roles" [level=2] [ref=e317]
+          - button "Add role" [ref=e318] [cursor=pointer]
+        - generic [ref=e319]:
+          - generic [ref=e320]:
+            - textbox "Role" [ref=e321]: Creator lead
+            - textbox "Person or TBD" [ref=e322]
+            - textbox "Contribution" [ref=e323]
+          - generic [ref=e324]:
+            - textbox "Role" [ref=e325]: Community lead
+            - textbox "Person or TBD" [ref=e326]
+            - textbox "Contribution" [ref=e327]
+          - generic [ref=e328]:
+            - textbox "Role" [ref=e329]: Technical support
+            - textbox "Person or TBD" [ref=e330]
+            - textbox "Contribution" [ref=e331]
+        - button "Generate fee plan" [ref=e332] [cursor=pointer]
+      - generic [ref=e334]:
+        - heading "Ready to plan" [level=2] [ref=e335]
+        - paragraph [ref=e336]: Add or edit contributor roles, then generate a mock fee sharing planning draft.
+  - button "Open Next.js Dev Tools" [ref=e84] [cursor=pointer]:
+    - img [ref=e85]
+  - alert [ref=e90]
